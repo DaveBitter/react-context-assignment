@@ -27,16 +27,16 @@ export default function Layout({ theme, setTheme, language, setLanguage }: Layou
 
   return (
     <div className={`min-h-screen flex flex-col ${
-      theme === 'light' 
-        ? 'bg-gradient-to-br from-gray-100 to-gray-200 text-gray-900' 
+      theme === 'light'
+        ? 'bg-gradient-to-br from-gray-100 to-gray-200 text-gray-900'
         : 'bg-gradient-to-br from-gray-900 to-gray-800 text-gray-100'
     }`}>
       <Header language={language} />
-      <Content 
-        theme={theme} 
-        setTheme={setTheme} 
-        language={language} 
-        setLanguage={setLanguage} 
+      <Content
+        theme={theme}
+        setTheme={setTheme}
+        language={language}
+        setLanguage={setLanguage}
       />
       <Footer theme={theme} language={language} />
     </div>

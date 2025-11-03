@@ -172,8 +172,8 @@ export default function Layout() {
 
   return (
     <div className={`min-h-screen flex flex-col ${
-      theme === 'light' 
-        ? 'bg-gradient-to-br from-gray-100 to-gray-200 text-gray-900' 
+      theme === 'light'
+        ? 'bg-gradient-to-br from-gray-100 to-gray-200 text-gray-900'
         : 'bg-gradient-to-br from-gray-900 to-gray-800 text-gray-100'
     }`}>
       <Header />
@@ -377,7 +377,7 @@ export default function SettingsPanel() {
               onClick={() => setTheme('light')}
               className={`flex-1 px-4 py-3 rounded-lg font-medium transition-all ${
                 theme === 'light'
-                  ? 'bg-gradient-to-r from-blue-500 to-indigo-500 text-white shadow-md scale-105'
+                  ? 'bg-linear-to-r from-blue-500 to-indigo-500 text-white shadow-md scale-105'
                   : 'bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-600'
               }`}
             >
@@ -387,7 +387,7 @@ export default function SettingsPanel() {
               onClick={() => setTheme('dark')}
               className={`flex-1 px-4 py-3 rounded-lg font-medium transition-all ${
                 theme === 'dark'
-                  ? 'bg-gradient-to-r from-blue-500 to-indigo-500 text-white shadow-md scale-105'
+                  ? 'bg-linear-to-r from-blue-500 to-indigo-500 text-white shadow-md scale-105'
                   : 'bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-600'
               }`}
             >
@@ -403,7 +403,7 @@ export default function SettingsPanel() {
               onClick={() => setLanguage('en')}
               className={`px-4 py-3 rounded-lg font-medium transition-all ${
                 language === 'en'
-                  ? 'bg-gradient-to-r from-blue-500 to-indigo-500 text-white shadow-md scale-105'
+                  ? 'bg-linear-to-r from-blue-500 to-indigo-500 text-white shadow-md scale-105'
                   : 'bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-600'
               }`}
             >
@@ -413,7 +413,7 @@ export default function SettingsPanel() {
               onClick={() => setLanguage('es')}
               className={`px-4 py-3 rounded-lg font-medium transition-all ${
                 language === 'es'
-                  ? 'bg-gradient-to-r from-blue-500 to-indigo-500 text-white shadow-md scale-105'
+                  ? 'bg-linear-to-r from-blue-500 to-indigo-500 text-white shadow-md scale-105'
                   : 'bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-600'
               }`}
             >
@@ -423,7 +423,7 @@ export default function SettingsPanel() {
               onClick={() => setLanguage('fr')}
               className={`px-4 py-3 rounded-lg font-medium transition-all ${
                 language === 'fr'
-                  ? 'bg-gradient-to-r from-blue-500 to-indigo-500 text-white shadow-md scale-105'
+                  ? 'bg-linear-to-r from-blue-500 to-indigo-500 text-white shadow-md scale-105'
                   : 'bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-600'
               }`}
             >

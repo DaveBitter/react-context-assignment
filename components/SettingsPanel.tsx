@@ -28,8 +28,8 @@ export default function SettingsPanel({ theme, setTheme, language, setLanguage }
             <button
               onClick={() => setTheme('light')}
               className={`flex-1 px-4 py-3 rounded-lg font-medium transition-all ${
-                theme === 'light'
-                  ? 'bg-gradient-to-r from-blue-500 to-indigo-500 text-white shadow-md scale-105'
+                theme === 'light' 
+                  ? 'bg-linear-to-r from-blue-500 to-indigo-500 text-white shadow-md scale-105' 
                   : 'bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-600'
               }`}
             >
@@ -38,8 +38,8 @@ export default function SettingsPanel({ theme, setTheme, language, setLanguage }
             <button
               onClick={() => setTheme('dark')}
               className={`flex-1 px-4 py-3 rounded-lg font-medium transition-all ${
-                theme === 'dark'
-                  ? 'bg-gradient-to-r from-blue-500 to-indigo-500 text-white shadow-md scale-105'
+                theme === 'dark' 
+                  ? 'bg-linear-to-r from-blue-500 to-indigo-500 text-white shadow-md scale-105' 
                   : 'bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-600'
               }`}
             >
@@ -54,8 +54,8 @@ export default function SettingsPanel({ theme, setTheme, language, setLanguage }
             <button
               onClick={() => setLanguage('en')}
               className={`px-4 py-3 rounded-lg font-medium transition-all ${
-                language === 'en'
-                  ? 'bg-gradient-to-r from-blue-500 to-indigo-500 text-white shadow-md scale-105'
+                language === 'en' 
+                  ? 'bg-linear-to-r from-blue-500 to-indigo-500 text-white shadow-md scale-105' 
                   : 'bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-600'
               }`}
             >
@@ -64,8 +64,8 @@ export default function SettingsPanel({ theme, setTheme, language, setLanguage }
             <button
               onClick={() => setLanguage('es')}
               className={`px-4 py-3 rounded-lg font-medium transition-all ${
-                language === 'es'
-                  ? 'bg-gradient-to-r from-blue-500 to-indigo-500 text-white shadow-md scale-105'
+                language === 'es' 
+                  ? 'bg-linear-to-r from-blue-500 to-indigo-500 text-white shadow-md scale-105' 
                   : 'bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-600'
               }`}
             >
@@ -74,8 +74,8 @@ export default function SettingsPanel({ theme, setTheme, language, setLanguage }
             <button
               onClick={() => setLanguage('fr')}
               className={`px-4 py-3 rounded-lg font-medium transition-all ${
-                language === 'fr'
-                  ? 'bg-gradient-to-r from-blue-500 to-indigo-500 text-white shadow-md scale-105'
+                language === 'fr' 
+                  ? 'bg-linear-to-r from-blue-500 to-indigo-500 text-white shadow-md scale-105' 
                   : 'bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-600'
               }`}
             >
