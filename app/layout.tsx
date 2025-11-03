@@ -1,10 +1,6 @@
-import type { Metadata } from "next";
-import "./globals.css";
+'use client';
 
-export const metadata: Metadata = {
-  title: "Next App",
-  description: "Next.js App Router",
-};
+import "./globals.css";
 
 export default function RootLayout({
   children,
