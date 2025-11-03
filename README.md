@@ -122,8 +122,19 @@ After completing this assignment:
 - Theme and language are accessible anywhere in the component tree
 - The app still functions exactly the same way!
 
-## 🔍 Hints
+## 🔍 Need Help?
 
-Look for `// TODO:` and `// TASK:` comments in the code - they'll guide you through the refactoring process.
+This project includes several resources to guide you:
+
+- **`HINTS.md`** - Progressive hints for each task if you get stuck
+- **`SOLUTION.md`** - Complete working solution with detailed explanations
+- **`WHY-CONTEXT.md`** - Deep dive into why Context exists and when to use it
+- **Code comments** - Look for `// TODO:` and `// TASK:` comments in the code
+
+**Recommended approach:**
+1. Try to solve each task on your own first
+2. If stuck, check HINTS.md for guidance
+3. Only look at SOLUTION.md after completing or if completely blocked
+4. Read WHY-CONTEXT.md to understand the deeper concepts
 
 Good luck! 🚀
