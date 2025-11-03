@@ -5,6 +5,7 @@ A hands-on learning project to understand React Context API and solve the prop d
 ## 🎯 Learning Objectives
 
 By completing this assignment, you will:
+
 - Understand what **prop drilling** is and why it's a problem
 - Learn how to use React's **Context API** to share state across components
 - Practice creating **Context Providers** and consuming them with **useContext**
@@ -13,11 +14,13 @@ By completing this assignment, you will:
 ## 🚀 Getting Started
 
 1. **Install dependencies:**
+
    ```bash
    npm install
    ```
 
 2. **Run the development server:**
+
    ```bash
    npm run dev
    ```
@@ -28,6 +31,7 @@ By completing this assignment, you will:
 ## 📋 The Current State (The Problem)
 
 This app currently works perfectly! It has:
+
 - **Theme toggling** (light/dark mode)
 - **Language switching** (English/Spanish/French)
 
@@ -52,9 +56,11 @@ Notice that **Layout** and **Content** components receive props they don't even 
 ### Task 0: Configure Tailwind Dark Mode (Already Done!)
 
 The project is already configured with Tailwind CSS v4. In `app/globals.css`, the dark mode variant is configured to use class-based toggling:
+
 ```css
 @variant dark (&:where(.dark, .dark *));
 ```
+
 This allows your app to control dark mode via state instead of system preferences.
 
 ### Task 1: Create a Theme Context
@@ -117,6 +123,7 @@ If you finish early or want to deepen your understanding:
 ## ✨ Expected Outcome
 
 After completing this assignment:
+
 - No more prop drilling through intermediate components
 - Cleaner component props (only what they actually need)
 - Theme and language are accessible anywhere in the component tree
@@ -132,6 +139,7 @@ This project includes several resources to guide you:
 - **Code comments** - Look for `// TODO:` and `// TASK:` comments in the code
 
 **Recommended approach:**
+
 1. Try to solve each task on your own first
 2. If stuck, check HINTS.md for guidance
 3. Only look at SOLUTION.md after completing or if completely blocked
