@@ -318,9 +318,9 @@ export default function Footer() {
   const { language } = useLanguage();
 
   const translations = {
-    en: { footer: 'Made with React Context Assignment', year: '2025' },
-    es: { footer: 'Hecho con React Context Assignment', year: '2025' },
-    fr: { footer: 'Créé avec React Context Assignment', year: '2025' },
+    en: { footer: 'React Context Learning Demo' },
+    es: { footer: 'Demo de aprendizaje de React Context' },
+    fr: { footer: 'Démo d\'apprentissage React Context' },
   };
 
   const t = translations[language];
@@ -332,7 +332,7 @@ export default function Footer() {
         : 'border-gray-700 bg-gray-800/50'
     }`}>
       <p className="text-sm text-black dark:text-gray-400">
-        {t.footer} © {t.year}
+        {t.footer}
       </p>
     </footer>
   );
