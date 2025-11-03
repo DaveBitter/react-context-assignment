@@ -1,6 +1,7 @@
 {
   "name": "react-context-assignment",
   "version": "0.1.0",
+  "description": "Hands-on React Context learning demo - understand and eliminate prop drilling",
   "private": true,
   "scripts": {
     "dev": "next dev",
